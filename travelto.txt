@@ -1,0 +1,1 @@
+create table travelto (ID int(3) not null primary key, NAME varchar(30) not null, PLACE varchar(50), PHONE_NUMBER number(10));
